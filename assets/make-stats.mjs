@@ -1,6 +1,6 @@
 // Draws dist/stats.svg from live GitHub numbers. The daily workflow runs this; it needs GITHUB_TOKEN.
 import { mkdirSync, writeFileSync } from 'node:fs';
-const LOGIN = process.env.GITHUB_REPOSITORY_OWNER || 'matthewlopez0977', NAME = 'Matthew Lopez';
+const LOGIN = process.env.GITHUB_REPOSITORY_OWNER || 'matthewlopez0977', NAME = 'Nestor';
 const AVATAR = ['.###.', '..#..', '#...#', '##.##', '..#..'];
 async function query(fields) {
   const res = await fetch('https://api.github.com/graphql', {

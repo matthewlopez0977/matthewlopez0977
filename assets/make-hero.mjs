@@ -1,6 +1,6 @@
 // Builds the banner. Edit NAME or LINES, then run: node assets/make-hero.mjs
 import { writeFileSync } from 'node:fs';
-const NAME = 'Matthew Lopez';
+const NAME = 'Nestor';
 const LINES = ['AI & full-stack developer', 'Python and TypeScript', 'On GitHub since 2014'];
 const AVATAR = ['.###.', '..#..', '#...#', '##.##', '..#..'];
 const COLS = 50, ROWS = 12, STEP = 24, LEFT = 36, TOP = 1, CHAR = 15, CYCLE = LINES.length * 4;

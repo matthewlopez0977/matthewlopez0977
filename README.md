@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Matthew Lopez, AI and full-stack developer">
+  <img src="assets/hero-light.svg" width="100%" alt="Nestor, AI and full-stack developer">
 </picture>
 
 <img src="dist/stats.svg" width="100%" alt="My GitHub followers, repositories, stars and all-time contributions">
