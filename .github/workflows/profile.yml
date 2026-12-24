@@ -26,14 +26,9 @@ jobs:
           outputs: |
             dist/snake.svg?color_snake=#17695f&color_dots=#ebedf0,#b9e6df,#7fcfc3,#2fa798,#17695f
             dist/snake-dark.svg?color_snake=#f0faf8&color_dots=#161b22,#17423d,#23766c,#4fb5a8,#98dcd3
-      - name: 3D contribution chart
-        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
       - name: Save the images
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dist profile-3d-contrib
+          git add dist
           git diff --cached --quiet || { git commit -m "Update profile graphics"; git push; }
