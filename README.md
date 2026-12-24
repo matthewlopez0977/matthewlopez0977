@@ -3,7 +3,7 @@
   <img src="assets/hero-light.svg" width="100%" alt="Matthew Lopez, AI and full-stack developer">
 </picture>
 
-<img src="dist/stats.svg" width="100%" alt="My GitHub followers, repositories, stars and contributions">
+<img src="dist/stats.svg" width="100%" alt="My GitHub followers, repositories, stars and all-time contributions">
 
 ![Language: Python](https://img.shields.io/badge/Language-Python-2fa798?style=flat&logo=python&logoColor=white)
 ![Language: TypeScript](https://img.shields.io/badge/Language-TypeScript-2fa798?style=flat&logo=typescript&logoColor=white)
@@ -43,9 +43,9 @@
   <img src="assets/stack-light.svg" width="100%" alt="Python, TypeScript, JavaScript, C#, C++, PHP, React, Next.js, Vue, HTML5, CSS, Sass, Tailwind, Bootstrap, MUI, jQuery, Node.js, FastAPI, Django, Laravel, WordPress, GraphQL, PostgreSQL, MySQL, MongoDB, AWS, Docker, Webpack, Git, GitHub">
 </picture>
 
-## My Year in 3D
+## My 2025 in 3D
 
-<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D chart of my contributions over the last year">
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D chart of my contributions in 2025">
 
 ## Contribution Snake
 
