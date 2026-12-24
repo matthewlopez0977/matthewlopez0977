@@ -5,6 +5,10 @@
 
 <img src="dist/stats.svg" width="100%" alt="My GitHub followers, repositories, stars and all-time contributions">
 
+<p align="center">
+  <a href="https://wa.me/13203215853"><img src="https://img.shields.io/badge/WhatsApp-Message_me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Message me on WhatsApp"></a>
+</p>
+
 ![Language: Python](https://img.shields.io/badge/Language-Python-2fa798?style=flat&logo=python&logoColor=white)
 ![Language: TypeScript](https://img.shields.io/badge/Language-TypeScript-2fa798?style=flat&logo=typescript&logoColor=white)
 ![Language: JavaScript](https://img.shields.io/badge/Language-JavaScript-2fa798?style=flat&logo=javascript&logoColor=white)
